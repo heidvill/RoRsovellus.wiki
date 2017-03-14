@@ -18,4 +18,4 @@ Sovelluksesta voi etsiä ruokareseptejä ja kirjautuneena lisätä niitä itse s
 ## Testaus
 
 ## Tuntikirjanpito
-14.3. 3h Sovelluksen aloitus. Datamallin suunnittelua.
+14.3. 4h Sovelluksen aloitus. Datamallin suunnittelua.
