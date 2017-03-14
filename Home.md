@@ -6,9 +6,9 @@ Sovelluksesta voi etsiä ruokareseptejä ja kirjautuneena lisätä niitä itse s
 ## Käyttöohje
 
 ## Datamalli
-![datamodel](https://yuml.me/1c7e66f6)
+![datamodel](http://yuml.me/33fd4e7b)
 
 ## Testaus
 
 ### Tuntikirjanpito
-14.3. Sovelluksen aloitus
+14.3. 3h Sovelluksen aloitus. Datamallin suunnittelua.
