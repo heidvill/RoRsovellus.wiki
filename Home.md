@@ -25,4 +25,5 @@ Sovelluksessa voi
 14.3. 4h Sovelluksen aloitus. Datamallin suunnittelua  
 16.3. 4h Modelien validointi. Tutustumista nested formiin  
 17.3. 3h Reseptin lomake. JavaScript  
-19.3. 2h Reseptilomakkeen JSON-muoto valmistumassa  
+18.3. 2h Reseptilomakkeen JSON-muoto valmistumassa  
+19.3. 2h Uuden reseptin tallennus onnistuu
