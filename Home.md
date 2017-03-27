@@ -26,5 +26,7 @@ Sovelluksessa voi
 16.3. 4h Modelien validointi. Tutustumista nested formiin  
 17.3. 3h Reseptin lomake. JavaScript  
 18.3. 2h Reseptilomakkeen JSON-muoto valmistumassa  
-19.3. 4,5h Uuden reseptin tallennus onnistuu. Travis. Testejä
-vk 1 yht. 17,5h
+19.3. 4,5h Uuden reseptin tallennus onnistuu. Travis. Testejä   
+vk 1 yht. 17,5h   
+27.3. 2h Lomakkeen lähettämisen jälkeen ohjaa kaikkien reseptien sivulle. Näyttää flash-viestin. Travis Yhdistetty Herokuun.   
+vk 3 yht. xx h
