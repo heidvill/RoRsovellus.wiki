@@ -28,5 +28,5 @@ Sovelluksessa voi
 18.3. 2h Reseptilomakkeen JSON-muoto valmistumassa  
 19.3. 4,5h Uuden reseptin tallennus onnistuu. Travis. Testejä   
 vk 1 yht. 17,5h   
-27.3. 2h Lomakkeen lähettämisen jälkeen ohjaa kaikkien reseptien sivulle. Näyttää flash-viestin. Travis Yhdistetty Herokuun.   
+27.3. 2,5h Lomakkeen lähettämisen jälkeen ohjaa kaikkien reseptien sivulle. Näyttää flash-viestin. Travis Yhdistetty Herokuun. Lomakkeen virhetilanteen käsittely aloitettu.   
 vk 3 yht. xx h
