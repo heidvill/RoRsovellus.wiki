@@ -29,5 +29,5 @@ Sovelluksessa voi
 19.3. 4,5h Uuden reseptin tallennus onnistuu. Travis. Testejä   
 vk 1 yht. 17,5h   
 27.3. 2,5h Lomakkeen lähettämisen jälkeen ohjaa kaikkien reseptien sivulle. Näyttää flash-viestin. Travis Yhdistetty Herokuun. Lomakkeen virhetilanteen käsittely aloitettu.   
-28.3. 2h Usean samannimisen id:n löytäminen, lomakkeen muokkaus   
+28.3. 3h Usean samannimisen id:n löytäminen, lomakkeen muokkaus. Uuden ingredientin lisääminen lomakkeelle aloitettu.   
 vk 3 yht. xx h
