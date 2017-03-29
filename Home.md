@@ -20,6 +20,7 @@ Sovelluksessa voi
 ![datamodel](http://yuml.me/e94a1a87)
 
 ## Testaus
+- Model tallentuu vain, jos sallitut arvot
 
 ## Tuntikirjanpito
 14.3. 4h Sovelluksen aloitus. Datamallin suunnittelua  
