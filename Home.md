@@ -32,5 +32,7 @@ vk 1 yht. 17,5h
 27.3. 2,5h Lomakkeen lähettämisen jälkeen ohjaa kaikkien reseptien sivulle. Näyttää flash-viestin. Travis Yhdistetty Herokuun. Lomakkeen virhetilanteen käsittely aloitettu.   
 28.3. 3h Usean samannimisen id:n löytäminen, lomakkeen muokkaus. Uuden ingredientin lisääminen lomakkeelle aloitettu.   
 29.3. 3h Virhetilanne tulostaa virheen konsoliin. Uuden ingredientin lisääminen toimii.   
-30.3. 2h Epävalidin lomaketiedon näyttäminen toimii. Turbolinks korjattu.
-vk 3 yht. xx h
+30.3. 2h Epävalidin lomaketiedon näyttäminen toimii. Turbolinks korjattu.   
+vk 3 yht. 8 h   
+9.4. 3h Javascriptin opiskelua   
+vk 4 yht. xx h   
