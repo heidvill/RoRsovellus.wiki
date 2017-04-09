@@ -34,5 +34,7 @@ vk 1 yht. 17,5h
 29.3. 3h Virhetilanne tulostaa virheen konsoliin. Uuden ingredientin lisääminen toimii.   
 30.3. 2h Epävalidin lomaketiedon näyttäminen toimii. Turbolinks korjattu.   
 vk 3 yht. 8 h   
-9.4. 3h Javascriptin opiskelua   
-vk 4 yht. xx h   
+8.4. 3h Javascriptin opiskelua.
+9.4. 2h Javascriptillä ingredientin lisäys ja poisto.      
+vk 4 yht. 5 h   
+vk 5 yht. xx h   
