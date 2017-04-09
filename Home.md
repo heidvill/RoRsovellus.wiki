@@ -38,3 +38,5 @@ vk 3 yht. 8 h
 9.4. 2h Javascriptillä ingredientin lisäys ja poisto.      
 vk 4 yht. 5 h   
 vk 5 yht. xx h   
+***
+yht.
