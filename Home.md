@@ -37,6 +37,7 @@ vk 3 yht. 8 h
 8.4. 3h Javascriptin opiskelua.   
 9.4. 2h Javascriptillä ingredientin lisäys ja poisto.      
 vk 4 yht. 5 h   
+10.4. 3h JSONin muotoilua ja controllerin puolella aloitettu usean sectionin/ingredientin lisäys.   
 vk 5 yht. xx h   
 ***
 yht.
