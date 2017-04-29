@@ -38,6 +38,10 @@ vk 3 yht. 8 h
 9.4. 2h Javascriptillä ingredientin lisäys ja poisto.      
 vk 4 yht. 5 h   
 10.4. 3h JSONin muotoilua ja controllerin puolella aloitettu usean sectionin/ingredientin lisäys.   
-vk 5 yht. xx h   
+vk 5 yht. 3 h   
+27.4. 1,5h reseptin kontrolleria   
+28.4. 3h reseptin kontrolleri, testaus, user-model   
+29.4. 6h testejä, userin ominaisuuksia lisää, category-model   
+vk 7 yht. 10,5 h
 ***
 yht.
