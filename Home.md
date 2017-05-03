@@ -17,7 +17,7 @@ Sovelluksessa voi
 ## Käyttöohje
 
 ## Datamalli
-![datamodel](http://yuml.mefd90b1a0)
+![datamodel](http://yuml.me/fd90b1a0)
 
 ## Testaus
 - Modelit tallentuu vain, jos validit arvot   
