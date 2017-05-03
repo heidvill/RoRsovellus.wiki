@@ -17,10 +17,11 @@ Sovelluksessa voi
 ## Käyttöohje
 
 ## Datamalli
-![datamodel](http://yuml.me/e94a1a87)
+![datamodel](http://yuml.mefd90b1a0)
 
 ## Testaus
-- Model tallentuu vain, jos sallitut arvot
+- Modelit tallentuu vain, jos validit arvot   
+- Railsin luomat valmiit Contoller- ja Views-testit   
 
 ## Tuntikirjanpito
 14.3. 4h Sovelluksen aloitus. Datamallin suunnittelua  
@@ -39,9 +40,10 @@ vk 3 yht. 8 h
 vk 4 yht. 5 h   
 10.4. 3h JSONin muotoilua ja controllerin puolella aloitettu usean sectionin/ingredientin lisäys.   
 vk 5 yht. 3 h   
-27.4. 1,5h reseptin kontrolleria   
-28.4. 3h reseptin kontrolleri, testaus, user-model   
-29.4. 6h testejä, userin ominaisuuksia lisää, category-model   
-vk 7 yht. 10,5 h
+27.4. 1,5h Reseptin kontrolleria   
+28.4. 3h Reseptin kontrolleri, testaus, user-model   
+29.4. 6h Testejä, userin ominaisuuksia lisää, category-model   
+vk 7 yht. 10,5 h   
+3.5. xxh Ingredientille kontrolleri ja views, categoryn yhteydet, testejä. Userin ja recipen lisäys toimii   
 ***
 yht.
