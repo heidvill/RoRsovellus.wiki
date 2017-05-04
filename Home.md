@@ -44,6 +44,8 @@ vk 5 yht. 3 h
 28.4. 3h Reseptin kontrolleri, testaus, user-model   
 29.4. 6h Testejä, userin ominaisuuksia lisää, category-model   
 vk 7 yht. 10,5 h   
-3.5. xxh Ingredientille kontrolleri ja views, categoryn yhteydet, testejä. Userin ja recipen lisäys toimii   
+3.5. 2,5h Ingredientille kontrolleri ja views, categoryn yhteydet, testejä. Userin ja recipen lisäys toimii   
+4.5. 3,5h Categoryn lisääminen/poistaminen reseptiltä, testejä.   
+vk 8 yht.   
 ***
 yht.
