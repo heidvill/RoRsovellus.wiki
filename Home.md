@@ -46,6 +46,7 @@ vk 5 yht. 3 h
 vk 7 yht. 10,5 h   
 3.5. 2,5h Ingredientille kontrolleri ja views, categoryn yhteydet, testejä. Userin ja recipen lisäys toimii   
 4.5. 3,5h Categoryn lisääminen/poistaminen reseptiltä, testejä.   
+5.5. 6,5h Reseptin editing, hienosäätöä   
 vk 8 yht.   
 ***
 yht.
