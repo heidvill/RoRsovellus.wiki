@@ -24,29 +24,30 @@ Sovelluksessa voi
 - Railsin luomat valmiit Contoller- ja Views-testit   
 
 ## Tuntikirjanpito
-14.3. 4h Sovelluksen aloitus. Datamallin suunnittelua  
-16.3. 4h Modelien validointi. Tutustumista nested formiin  
-17.3. 3h Reseptin lomake. JavaScript  
-18.3. 2h Reseptilomakkeen JSON-muoto valmistumassa  
-19.3. 4,5h Uuden reseptin tallennus onnistuu. Travis. Testejä   
-vk 1 yht. 17,5h   
-27.3. 2,5h Lomakkeen lähettämisen jälkeen ohjaa kaikkien reseptien sivulle. Näyttää flash-viestin. Travis Yhdistetty Herokuun. Lomakkeen virhetilanteen käsittely aloitettu.   
-28.3. 3h Usean samannimisen id:n löytäminen, lomakkeen muokkaus. Uuden ingredientin lisääminen lomakkeelle aloitettu.   
-29.3. 3h Virhetilanne tulostaa virheen konsoliin. Uuden ingredientin lisääminen toimii.   
-30.3. 2h Epävalidin lomaketiedon näyttäminen toimii. Turbolinks korjattu.   
-vk 3 yht. 8 h   
-8.4. 3h Javascriptin opiskelua.   
-9.4. 2h Javascriptillä ingredientin lisäys ja poisto.      
-vk 4 yht. 5 h   
-10.4. 3h JSONin muotoilua ja controllerin puolella aloitettu usean sectionin/ingredientin lisäys.   
-vk 5 yht. 3 h   
-27.4. 1,5h Reseptin kontrolleria   
-28.4. 3h Reseptin kontrolleri, testaus, user-model   
-29.4. 6h Testejä, userin ominaisuuksia lisää, category-model   
-vk 7 yht. 10,5 h   
-3.5. 2,5h Ingredientille kontrolleri ja views, categoryn yhteydet, testejä. Userin ja recipen lisäys toimii   
-4.5. 3,5h Categoryn lisääminen/poistaminen reseptiltä, testejä.   
-5.5. 6,5h Reseptin editing, hienosäätöä   
-vk 8 yht.   
-***
-yht.
+| Pv | Tunnit | Aihe 
+| --- | --- | --- 
+| 14.3. | 4h | Sovelluksen aloitus. Datamallin suunnittelua  
+| 16.3. | 4h | Modelien validointi. Tutustumista nested formiin  
+| 17.3. | 3h | Reseptin lomake. JavaScript  
+| 18.3. | 2h | Reseptilomakkeen JSON-muoto valmistumassa  
+|19.3. | 4,5h | Uuden reseptin tallennus onnistuu. Travis. Testejä   
+|vk 1  | 17,5h   
+| 27.3. | 2,5h | Lomakkeen lähettämisen jälkeen ohjaa kaikkien reseptien sivulle. Näyttää flash-viestin. Travis Yhdistetty Herokuun. Lomakkeen virhetilanteen käsittely aloitettu.   
+| 28.3. | 3h | Usean samannimisen id:n löytäminen, lomakkeen muokkaus. Uuden ingredientin lisääminen lomakkeelle aloitettu.   
+| 29.3. | 3h | Virhetilanne tulostaa virheen konsoliin. Uuden ingredientin lisääminen toimii.   
+| 30.3. | 2h | Epävalidin lomaketiedon näyttäminen toimii. Turbolinks korjattu.   
+|vk 3 | 8 h   
+| 8.4. | 3h | Javascriptin opiskelua.   
+| 9.4. | 2h | Javascriptillä ingredientin lisäys ja poisto.      
+|vk 4 | 5 h   
+| 10.4. | 3h | JSONin muotoilua ja controllerin puolella aloitettu usean sectionin/ingredientin lisäys.   
+| vk 5 | 3 h   
+| 27.4. | 1,5h | Reseptin kontrolleria   
+| 28.4. | 3h | Reseptin kontrolleri, testaus, user-model   
+| 29.4. | 6h | Testejä, userin ominaisuuksia lisää, category-model   
+| vk 7 | 10,5 h   
+| 3.5. | 2,5h | Ingredientille kontrolleri ja views, categoryn yhteydet, testejä. Userin ja recipen lisäys toimii   
+| 4.5. | 3,5h | Categoryn lisääminen/poistaminen reseptiltä, testejä.   
+| 5.5. | 6,5h | Reseptin editing, hienosäätöä   
+| vk 8 | xx 
+| yht. |
