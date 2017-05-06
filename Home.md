@@ -49,5 +49,6 @@ Sovelluksessa voi
 | 3.5. | 2,5h | Ingredientille kontrolleri ja views, categoryn yhteydet, testejä. Userin ja recipen lisäys toimii   
 | 4.5. | 3,5h | Categoryn lisääminen/poistaminen reseptiltä, testejä.   
 | 5.5. | 6,5h | Reseptin editing, hienosäätöä   
+| 6.5. | 3,5 | Testejä ja pientä muokkausta.
 | vk 8 | xx 
 | yht. |
