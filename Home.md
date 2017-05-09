@@ -26,7 +26,8 @@ Reseptit, kategoriat, ainesosat ja käyttäjät näkee kirjautumatta.
 Uuden käyttäjän voi luoda navigointipalkin linkistä. Tämän jälkeen voi suorittaa kirjautumisen.   
 
 Kirjautuneen käyttäjän navigointipalkki on hieman erinäköinen kuin kirjautumattoman.   
-Kirjautunut käyttäjä voi linkistä lisätä uuden reseptin, ainesosan tai kategorian sekä tietysti samat ominaisuudet kuin kirjautumattomallakin.
+Kirjautunut käyttäjä voi navigointipalkin pudotusvalikosta lisätä uuden reseptin, ainesosan tai kategorian sekä tietysti samat ominaisuudet kuin kirjautumattomallakin.   
+Lisäksi kirjautuneelle käyttäjälle on pudotusvalikko, josta pääsee omiin tietoihin, salasanan vaihtoon tai kirjautumaan ulos.   
 
 ## Datamalli
 ![datamodel](http://yuml.me/13a3582c)
@@ -68,4 +69,5 @@ Kirjautunut käyttäjä voi linkistä lisätä uuden reseptin, ainesosan tai kat
 | vk 8 | 17,5 h
 | 8.5. | 4h | Testejä ja refaktorointia
 | vk 9 | xxh
+| | | Lisäksi dokumentaation ajantasainen ylläpito koko kurssin ajan.
 | yht. |
