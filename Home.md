@@ -33,6 +33,7 @@ Reseptillä voi olla korkeintaan 5 alaosiota ja kullakin osiolla enintään 15 a
 Ohjelma ei anna virheilmoitusta, jos reseptin muokkaustilassa jättää ainesosan rivin tyhjäksi. Tällöin kuitenkaan reseptiä ei voi tallentaa.
 
 ## Datamalli
+Reseptin ja kategorian välillä on välitaulu, jota ei ole merkitty kuvaan.   
 ![datamodel](http://yuml.me/13a3582c)
 
 ## Testaus
