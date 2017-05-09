@@ -16,20 +16,26 @@ kirjautuneena:
 * muokata ainesosia ja kategorioita.
 * muokata ja poistaa vain omia reseptejä.
 
+Jatkokehitys:
+* Recipen amountille unit (voi olla esim. kpl eikä pelkästään henkilömäärä)
+* Käyttäjille arvostelu- ja kommentointimahdollisuus
+* Kuvan liittäminen reseptiin
+
 ## Käyttöohje
 Reseptit, kategoriat, ainesosat ja käyttäjät näkee kirjautumatta.   
-Uuden käyttäjän voi luoda navigointipalkin linkistä. Tämän jälkeen voi suorittaa kirjautumisen.
-Kirjautuneen käyttäjän navigointipalkki on hieman erinäköinen kuin kirjautumattoman.
-Kirjautunut käyttäjä voi linkistä lisätä uuden reseptin, ainesosan tai kategorian.
+Uuden käyttäjän voi luoda navigointipalkin linkistä. Tämän jälkeen voi suorittaa kirjautumisen.   
+
+Kirjautuneen käyttäjän navigointipalkki on hieman erinäköinen kuin kirjautumattoman.   
+Kirjautunut käyttäjä voi linkistä lisätä uuden reseptin, ainesosan tai kategorian sekä tietysti samat ominaisuudet kuin kirjautumattomallakin.
 
 ## Datamalli
-![datamodel](http://yuml.me/fd90b1a0)
+![datamodel](http://yuml.me/13a3582c)
 
 ## Testaus
 - Testikattavuus > 90%
 - Modelit tallentuu vain, jos validit arvot   
-- Railsin luomat valmiit Contoller- ja Views-testit   
-- Features-hakemistossa RecipeSPage ja UsersPage testit.
+- Railsin luomat valmiit Contoller- ja Views-testit muokattu omaan toteutukseen sopiviksi   
+- Features-hakemistossa RecipesPage ja UsersPage testit
 
 ## Tuntikirjanpito
 | Pv | Tunnit | Aihe 
