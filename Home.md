@@ -29,6 +29,9 @@ Kirjautuneen käyttäjän navigointipalkki on hieman erinäköinen kuin kirjautu
 Kirjautunut käyttäjä voi navigointipalkin pudotusvalikosta lisätä uuden reseptin, ainesosan tai kategorian sekä tietysti samat ominaisuudet kuin kirjautumattomallakin.   
 Lisäksi kirjautuneelle käyttäjälle on pudotusvalikko, josta pääsee omiin tietoihin, salasanan vaihtoon tai kirjautumaan ulos.   
 
+Reseptillä voi olla korkeintaan 5 alaosiota ja kullakin osiolla enintään 15 ainesosaa.   
+Ohjelma ei anna virheilmoitusta, jos reseptin muokkaustilassa jättää ainesosan rivin tyhjäksi. Tällöin kuitenkaan reseptiä ei voi tallentaa.
+
 ## Datamalli
 ![datamodel](http://yuml.me/13a3582c)
 
