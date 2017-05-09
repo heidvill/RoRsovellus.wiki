@@ -9,19 +9,27 @@
 
 ## Käyttötarkoitus
 Sovelluksessa voi 
-* etsiä ruokareseptejä
-* kirjautuneena lisätä reseptejä
-* kirjautuneena kommentoida reseptejä
-* kirjautuneena arvostella reseptejä
+* kirjautumatta selata ruokareseptejä, kategorioita, ainesosia ja käyttäjiä sekä luoda itselleen käyttäjä.   
+
+kirjautuneena:
+* lisätä reseptejä, kategorioita ja ainesosia.
+* muokata ainesosia ja kategorioita.
+* muokata ja poistaa vain omia reseptejä.
 
 ## Käyttöohje
+Reseptit, kategoriat, ainesosat ja käyttäjät näkee kirjautumatta.   
+Uuden käyttäjän voi luoda navigointipalkin linkistä. Tämän jälkeen voi suorittaa kirjautumisen.
+Kirjautuneen käyttäjän navigointipalkki on hieman erinäköinen kuin kirjautumattoman.
+Kirjautunut käyttäjä voi linkistä lisätä uuden reseptin, ainesosan tai kategorian.
 
 ## Datamalli
 ![datamodel](http://yuml.me/fd90b1a0)
 
 ## Testaus
+- Testikattavuus > 90%
 - Modelit tallentuu vain, jos validit arvot   
 - Railsin luomat valmiit Contoller- ja Views-testit   
+- Features-hakemistossa RecipeSPage ja UsersPage testit.
 
 ## Tuntikirjanpito
 | Pv | Tunnit | Aihe 
@@ -50,5 +58,8 @@ Sovelluksessa voi
 | 4.5. | 3,5h | Categoryn lisääminen/poistaminen reseptiltä, testejä.   
 | 5.5. | 6,5h | Reseptin editing, hienosäätöä   
 | 6.5. | 3,5 | Testejä ja pientä muokkausta.
-| vk 8 | xx 
+| 7.5. | 1,5h | Vain kirjautunut voi lisätä/muokata. Receptien ja ingredienttien järjestys. RecipesControllerin refaktorointia
+| vk 8 | 17,5 h
+| 8.5. | 4h | Testejä ja refaktorointia
+| vk 9 | xxh
 | yht. |
