@@ -14,6 +14,7 @@ Sovelluksessa voi
 kirjautuneena:
 * lisätä reseptejä ja kategorioita.
 * muokata ainesosia ja kategorioita.
+* liittää reseptiin kategorioita.
 * muokata ja poistaa vain omia reseptejä.
 
 Jatkokehitys:
