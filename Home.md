@@ -21,6 +21,7 @@ Jatkokehitys:
 * Käyttäjille arvostelu- ja kommentointimahdollisuus
 * Kuvan liittäminen reseptiin
 * Grillaussää API'lla
+* Välimuistin käyttö
 
 ## Käyttöohje
 Reseptit, kategoriat, ainesosat ja käyttäjät näkee kirjautumatta.   
@@ -31,7 +32,10 @@ Kirjautunut käyttäjä voi navigointipalkin pudotusvalikosta lisätä uuden res
 Lisäksi kirjautuneelle käyttäjälle on pudotusvalikko, josta pääsee omiin tietoihin, salasanan vaihtoon tai kirjautumaan ulos.   
 
 Reseptillä voi olla korkeintaan 5 alaosiota ja kullakin osiolla enintään 15 ainesosaa.   
-Aineisosia ei voi luoda yksittäin vaan ne luodaan reseptin luonnin yhteydessä. Ainesosa, joka ei liity mihinkään reseptiin, poistetaan.
+Aineisosia ei voi luoda yksittäin vaan ne luodaan reseptin luonnin yhteydessä. Ainesosa, joka ei liity mihinkään reseptiin, poistetaan.   
+
+Reseptin new- ja edit-lomakkeet on tehty Javascriptiä hyödyntämällä.   
+Ulkoasu on toteutettu Bootstrapilla.   
 
 ## Datamalli
 Reseptin ja kategorian välillä on välitaulu, jota ei ole merkitty kuvaan.   
@@ -40,7 +44,7 @@ Reseptin ja kategorian välillä on välitaulu, jota ei ole merkitty kuvaan.
 ## Testaus
 - Testikattavuus > 90%
 - Modelit tallentuu vain, jos validit arvot   
-- Railsin luomat valmiit Contoller- ja Views-testit muokattu omaan toteutukseen sopiviksi   
+- Railsin luomat valmiit Routing-, Contoller- ja Views-testit muokattu omaan toteutukseen sopiviksi   
 - Features-hakemistossa RecipesPage ja UsersPage testit
 
 Testeissä ei ole
