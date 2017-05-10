@@ -20,6 +20,7 @@ Jatkokehitys:
 * Recipen amountille unit (voi olla esim. kpl eikä pelkästään henkilömäärä)
 * Käyttäjille arvostelu- ja kommentointimahdollisuus
 * Kuvan liittäminen reseptiin
+* Grillaussää APIlla
 
 ## Käyttöohje
 Reseptit, kategoriat, ainesosat ja käyttäjät näkee kirjautumatta.   
@@ -72,7 +73,7 @@ Reseptin ja kategorian välillä on välitaulu, jota ei ole merkitty kuvaan.
 | vk 8 | 17,5 h
 | 8.5. | 4h | Testejä ja refaktorointia
 | 9.5. | 4,5h | Reseptin virheilmon tutkimista
-| 10.5. | xx | Näyttää reseptin virheilmot oikein new- ja edit-sivuilla. Refaktorointia.
-| vk 9 | xxh
+| 10.5. | xxh | Näyttää reseptin virheilmot oikein new- ja edit-sivuilla. Refaktorointia. Ulkoasun hienosäätöä.
+| vk 9 | xx h
 | | | Lisäksi dokumentaation ajantasainen ylläpito koko kurssin ajan.
 | yht. |
