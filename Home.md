@@ -83,7 +83,7 @@ Testeissä ei ole
 | vk 8 | 17,5 h
 | 8.5. | 4h | Testejä ja refaktorointia
 | 9.5. | 4,5h | Reseptin virheilmon tutkimista
-| 10.5. | 5h | Näyttää reseptin virheilmot oikein new- ja edit-sivuilla. Refaktorointia. Ulkoasun hienosäätöä. Pientä muokkausta
-| vk 9 | 13,5 h
+| 10.5. | 5,5h | Näyttää reseptin virheilmot oikein new- ja edit-sivuilla. Refaktorointia. Ulkoasun hienosäätöä. Pientä muokkausta
+| vk 9 | 14 h
 | | | Lisäksi dokumentaation ajantasainen ylläpito koko kurssin ajan.
-| yht. | 75 h
+| yht. | 75,5 h
