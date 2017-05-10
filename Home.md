@@ -9,10 +9,10 @@
 
 ## Käyttötarkoitus
 Sovelluksessa voi 
-* kirjautumatta selata ruokareseptejä, kategorioita, ainesosia ja käyttäjiä sekä luoda itselleen käyttäjä.   
+* kirjautumatta selata ruokareseptejä, kategorioita, ainesosia ja käyttäjiä sekä luoda itselleen käyttäjän.   
 
 kirjautuneena:
-* lisätä reseptejä, kategorioita ja ainesosia.
+* lisätä reseptejä ja kategorioita.
 * muokata ainesosia ja kategorioita.
 * muokata ja poistaa vain omia reseptejä.
 
@@ -20,17 +20,18 @@ Jatkokehitys:
 * Recipen amountille unit (voi olla esim. kpl eikä pelkästään henkilömäärä)
 * Käyttäjille arvostelu- ja kommentointimahdollisuus
 * Kuvan liittäminen reseptiin
-* Grillaussää APIlla
+* Grillaussää API'lla
 
 ## Käyttöohje
 Reseptit, kategoriat, ainesosat ja käyttäjät näkee kirjautumatta.   
 Uuden käyttäjän voi luoda navigointipalkin linkistä. Tämän jälkeen voi suorittaa kirjautumisen.   
 
 Kirjautuneen käyttäjän navigointipalkki on hieman erinäköinen kuin kirjautumattoman.   
-Kirjautunut käyttäjä voi navigointipalkin pudotusvalikosta lisätä uuden reseptin, ainesosan tai kategorian sekä tietysti samat ominaisuudet kuin kirjautumattomallakin.   
+Kirjautunut käyttäjä voi navigointipalkin pudotusvalikosta lisätä uuden reseptin tai kategorian sekä tietysti samat ominaisuudet kuin kirjautumattomallakin.   
 Lisäksi kirjautuneelle käyttäjälle on pudotusvalikko, josta pääsee omiin tietoihin, salasanan vaihtoon tai kirjautumaan ulos.   
 
 Reseptillä voi olla korkeintaan 5 alaosiota ja kullakin osiolla enintään 15 ainesosaa.   
+Aineisosia ei voi luoda yksittäin vaan ne luodaan reseptin luonnin yhteydessä. Ainesosa, joka ei liity mihinkään reseptiin, poistetaan.
 
 ## Datamalli
 Reseptin ja kategorian välillä on välitaulu, jota ei ole merkitty kuvaan.   
@@ -41,6 +42,10 @@ Reseptin ja kategorian välillä on välitaulu, jota ei ole merkitty kuvaan.
 - Modelit tallentuu vain, jos validit arvot   
 - Railsin luomat valmiit Contoller- ja Views-testit muokattu omaan toteutukseen sopiviksi   
 - Features-hakemistossa RecipesPage ja UsersPage testit
+
+Testeissä ei ole
+* Selainpuolen Capybara-testausta Ingredientille ja Categorylle
+* Kirjautunut käyttäjä ei voi muokata/poistaa toisen reseptiä
 
 ## Tuntikirjanpito
 | Pv | Tunnit | Aihe 
@@ -73,7 +78,7 @@ Reseptin ja kategorian välillä on välitaulu, jota ei ole merkitty kuvaan.
 | vk 8 | 17,5 h
 | 8.5. | 4h | Testejä ja refaktorointia
 | 9.5. | 4,5h | Reseptin virheilmon tutkimista
-| 10.5. | xxh | Näyttää reseptin virheilmot oikein new- ja edit-sivuilla. Refaktorointia. Ulkoasun hienosäätöä.
-| vk 9 | xx h
+| 10.5. | 5h | Näyttää reseptin virheilmot oikein new- ja edit-sivuilla. Refaktorointia. Ulkoasun hienosäätöä. Pientä muokkausta
+| vk 9 | 13,5 h
 | | | Lisäksi dokumentaation ajantasainen ylläpito koko kurssin ajan.
-| yht. |
+| yht. | 75 h
