@@ -30,7 +30,6 @@ Kirjautunut käyttäjä voi navigointipalkin pudotusvalikosta lisätä uuden res
 Lisäksi kirjautuneelle käyttäjälle on pudotusvalikko, josta pääsee omiin tietoihin, salasanan vaihtoon tai kirjautumaan ulos.   
 
 Reseptillä voi olla korkeintaan 5 alaosiota ja kullakin osiolla enintään 15 ainesosaa.   
-Ohjelma ei anna virheilmoitusta, jos reseptin muokkaustilassa jättää ainesosan rivin tyhjäksi. Tällöin kuitenkaan reseptiä ei voi tallentaa.
 
 ## Datamalli
 Reseptin ja kategorian välillä on välitaulu, jota ei ole merkitty kuvaan.   
@@ -72,6 +71,8 @@ Reseptin ja kategorian välillä on välitaulu, jota ei ole merkitty kuvaan.
 | 7.5. | 1,5h | Vain kirjautunut voi lisätä/muokata. Receptien ja ingredienttien järjestys. RecipesControllerin refaktorointia
 | vk 8 | 17,5 h
 | 8.5. | 4h | Testejä ja refaktorointia
+| 9.5. | 4,5h | Reseptin virheilmon tutkimista
+| 10.5. | xx | Näyttää reseptin virheilmot oikein new- ja edit-sivuilla. Refaktorointia.
 | vk 9 | xxh
 | | | Lisäksi dokumentaation ajantasainen ylläpito koko kurssin ajan.
 | yht. |
